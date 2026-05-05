@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download</title>
+  <style>
+    body{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      font-family:sans-serif;
+      padding-top:60px;
+    }
+    .btn{
+      display:block;
+      margin:15px auto;
+      padding:15px;
+      width:85%;
+      max-width:320px;
+      border-radius:10px;
+      font-size:18px;
+      text-decoration:none;
+      color:white;
+      font-weight:bold;
+    }
+    .yellow{background:#facc15; color:black;}
+    .red{background:#ef4444;}
+    .green{background:#22c55e;}
+    .orange{background:#f97316;}
+    .blue{background:#2563eb;}
+  </style>
+</head>
+<body>
+
+<h2>Download Your Movie</h2>
+
+<a class="btn yellow" onclick="go()">⚡ Instant Download ⚡</a>
+<a class="btn red" href="#">⚡ Fast Download ⚡</a>
+<a class="btn green" href="#">🚀 Server Download 🚀</a>
+<a class="btn orange" href="#">▶ Online Play ▶</a>
+<a class="btn blue" href="#">⬇ FilePress Download ⬇</a>
+
+<p style="margin-top:20px;color:orange;">
+❌ No resume | ⏳ Link expires soon
+</p>
+
+<script>
+function go(){
+  setTimeout(()=>{
+    window.location.href="https://drive.google.com/uc?export=download&id=1GYRRlpViaEDpOGf5KqwubEyaslF-a6AD/view?usp=drivesdk";
+  },2000);
+}
+</script>
+
+</body>
+</html>
